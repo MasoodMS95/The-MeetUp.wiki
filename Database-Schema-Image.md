@@ -1,0 +1,1 @@
+[meetup-database-schema]: https://cdn.discordapp.com/attachments/1137540999300796577/1138099127213899826/meetup-db-schema.png
