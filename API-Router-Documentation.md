@@ -1,10 +1,4 @@
-# `<name of application here>`
-
-## Database Schema Design
-
-`<insert database schema design here>`
-
-## API Documentation
+# API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
